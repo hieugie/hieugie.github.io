@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách quyền riêng tư – Âm Lịch</title>
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/logo.svg" alt="">Âm Lịch</a>
+    <nav>
+      <a href="privacy.html" aria-current="page">Quyền riêng tư</a>
+      <a href="terms.html">Điều khoản</a>
+      <a href="delete-data.html">Xóa dữ liệu</a>
+      <a href="support.html">Hỗ trợ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap doc">
+  <h1>Chính sách quyền riêng tư</h1>
+  <p class="meta">Ứng dụng Âm Lịch (mã ứng dụng <code>vn.hieugie.amlich.app</code>) · Có hiệu lực từ ngày 14/12/2026</p>
+
+  <p>Chính sách này giải thích ứng dụng Âm Lịch ("ứng dụng") thu thập dữ liệu nào, dùng để làm gì, chia sẻ cho ai và bạn có những quyền gì. Ứng dụng do nhà phát triển <strong>Hieugie</strong> ("chúng tôi") phát hành trên Google Play.</p>
+
+  <div class="note"><strong>Tóm tắt:</strong> bạn dùng được ứng dụng mà không cần tài khoản. Hồ sơ (tên, ngày giờ sinh, giới tính) chỉ lưu trên điện thoại của bạn, trừ khi bạn tự chọn đăng nhập để sao lưu. Ứng dụng có quảng cáo của Google AdMob; gói Premium thì không có quảng cáo. Chúng tôi không bán dữ liệu cá nhân của bạn.</div>
+
+  <nav class="toc" aria-label="Mục lục">
+    <ol>
+      <li><a href="#thu-thap">Dữ liệu chúng tôi xử lý</a></li>
+      <li><a href="#muc-dich">Mục đích sử dụng</a></li>
+      <li><a href="#ben-thu-ba">Dịch vụ bên thứ ba</a></li>
+      <li><a href="#quang-cao">Quảng cáo và lựa chọn của bạn</a></li>
+      <li><a href="#quyen">Quyền truy cập trên điện thoại</a></li>
+      <li><a href="#luu-tru">Nơi lưu trữ và thời gian lưu</a></li>
+      <li><a href="#bao-mat">Bảo mật</a></li>
+      <li><a href="#quyen-cua-ban">Quyền của bạn</a></li>
+      <li><a href="#tre-em">Trẻ em</a></li>
+      <li><a href="#thay-doi">Thay đổi chính sách</a></li>
+      <li><a href="#lien-he">Liên hệ</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="thu-thap">1. Dữ liệu chúng tôi xử lý</h2>
+
+  <h3>1.1. Dữ liệu bạn nhập, lưu trên điện thoại</h3>
+  <ul>
+    <li><strong>Hồ sơ</strong> (không bắt buộc): tên gọi, ngày sinh, giờ sinh, giới tính. Dùng để tính tuổi âm, Can Chi, mệnh, cung và đưa ra gợi ý "Hôm nay với bạn".</li>
+    <li><strong>Dữ liệu dùng app</strong>: nghi lễ yêu thích, checklist chuẩn bị, danh sách đồ cúng đã đánh dấu, nhắc nhở bạn tạo (ví dụ ngày giỗ), lịch sử xem gần đây, lịch sử nghe Tịnh tâm, cài đặt (vùng miền, giao diện, thông báo).</li>
+  </ul>
+  <p>Những dữ liệu này nằm trong bộ nhớ riêng của ứng dụng trên điện thoại. Chúng tôi không nhận được chúng, trừ trường hợp ở mục 1.2.</p>
+  <p>Nếu bạn bật <em>Sao lưu của Google</em> trong cài đặt Android, hệ điều hành có thể tự sao lưu dữ liệu ứng dụng vào tài khoản Google Drive của bạn và khôi phục khi bạn đổi máy. Việc này do Google thực hiện theo cài đặt của bạn; chúng tôi không đọc được bản sao lưu đó.</p>
+
+  <h3>1.2. Khi bạn chọn đăng nhập (tính năng tùy chọn)</h3>
+  <p>Nếu bạn đăng nhập bằng tài khoản Google để sao lưu và dùng trên nhiều máy, chúng tôi xử lý thêm:</p>
+  <ul>
+    <li>Mã người dùng, địa chỉ email, tên hiển thị và ảnh đại diện từ tài khoản Google (qua Firebase Authentication).</li>
+    <li>Bản sao hồ sơ và cài đặt ở mục 1.1, lưu trên Cloud Firestore gắn với mã người dùng của bạn.</li>
+  </ul>
+  <p>Để xác minh gói Premium, ứng dụng có thể tạo một mã người dùng ẩn danh (Firebase Anonymous Authentication) không gắn với tên hay email của bạn.</p>
+
+  <h3>1.3. Dữ liệu thu thập tự động</h3>
+  <ul>
+    <li><strong>Thống kê sử dụng</strong> (Firebase Analytics): màn hình đã mở, tính năng đã dùng, phiên bản app, loại máy, phiên bản Android, quốc gia ước tính, mã định danh ứng dụng. Chúng tôi <strong>không</strong> gửi tên, ngày sinh, giờ sinh hay giới tính của bạn vào thống kê.</li>
+    <li><strong>Báo lỗi</strong> (Firebase Crashlytics): thông tin kỹ thuật khi ứng dụng gặp lỗi, như dòng mã bị lỗi, loại máy, phiên bản Android, trạng thái bộ nhớ, mã cài đặt.</li>
+    <li><strong>Dữ liệu quảng cáo</strong> (Google AdMob): xem <a href="#quang-cao">mục 4</a>.</li>
+  </ul>
+
+  <h3>1.4. Giao dịch mua</h3>
+  <p>Gói Premium được bán qua Google Play. Google xử lý thanh toán; chúng tôi <strong>không</strong> nhận số thẻ hay thông tin thanh toán của bạn. Chúng tôi chỉ nhận thông tin giao dịch từ Google: mã sản phẩm, mã giao dịch (purchase token, order ID), thời điểm mua, trạng thái và thời hạn gói, để mở và giữ quyền Premium cho bạn.</p>
+
+  <h2 id="muc-dich">2. Mục đích sử dụng</h2>
+  <table>
+    <thead><tr><th>Mục đích</th><th>Dữ liệu dùng</th><th>Cơ sở</th></tr></thead>
+    <tbody>
+      <tr><td>Tính lịch, gợi ý theo tuổi, nhắc nhở</td><td>Hồ sơ, dữ liệu dùng app (xử lý trên máy)</td><td>Bạn tự nhập và có thể xóa</td></tr>
+      <tr><td>Sao lưu, đồng bộ giữa các máy</td><td>Tài khoản Google, hồ sơ, cài đặt</td><td>Sự đồng ý khi bạn chọn đăng nhập</td></tr>
+      <tr><td>Cung cấp và xác minh gói Premium</td><td>Thông tin giao dịch, mã người dùng</td><td>Thực hiện hợp đồng mua bán</td></tr>
+      <tr><td>Hiển thị quảng cáo để duy trì bản miễn phí</td><td>Dữ liệu quảng cáo (mục 4)</td><td>Sự đồng ý của bạn khi pháp luật yêu cầu</td></tr>
+      <tr><td>Sửa lỗi, cải thiện ứng dụng</td><td>Thống kê sử dụng, báo lỗi</td><td>Sự đồng ý khi cài đặt và sử dụng; bạn có thể yêu cầu ngừng</td></tr>
+      <tr><td>Trả lời yêu cầu hỗ trợ</td><td>Email và nội dung bạn gửi</td><td>Bạn chủ động liên hệ</td></tr>
+    </tbody>
+  </table>
+  <p>Chúng tôi không dùng dữ liệu của bạn để đưa ra quyết định tự động có ảnh hưởng pháp lý đến bạn. Các gợi ý xem ngày, hợp tuổi chỉ mang tính tham khảo văn hóa.</p>
+
+  <h2 id="ben-thu-ba">3. Dịch vụ bên thứ ba</h2>
+  <p>Ứng dụng dùng các dịch vụ sau của Google. Mỗi dịch vụ có chính sách riêng:</p>
+  <ul>
+    <li>Google Play Billing (thanh toán) – <a href="https://policies.google.com/privacy" rel="noopener">Chính sách quyền riêng tư của Google</a></li>
+    <li>Google AdMob và User Messaging Platform (quảng cáo, xin đồng ý) – <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Cách Google sử dụng dữ liệu từ ứng dụng đối tác</a></li>
+    <li>Firebase Analytics, Crashlytics, Authentication, Cloud Firestore, Cloud Functions, Remote Config – <a href="https://firebase.google.com/support/privacy" rel="noopener">Quyền riêng tư và bảo mật trong Firebase</a></li>
+  </ul>
+  <p>Chúng tôi không bán, cho thuê hay trao đổi dữ liệu cá nhân của bạn. Chúng tôi chỉ cung cấp dữ liệu cho cơ quan nhà nước khi có yêu cầu hợp pháp theo quy định của pháp luật Việt Nam.</p>
+
+  <h2 id="quang-cao">4. Quảng cáo và lựa chọn của bạn</h2>
+  <p>Bản miễn phí hiển thị quảng cáo của Google AdMob. Để hiển thị và đo lường quảng cáo, Google có thể thu thập: mã quảng cáo của thiết bị (Advertising ID), địa chỉ IP, loại máy, ngôn ngữ, tương tác với quảng cáo. Google có thể dùng dữ liệu này để cá nhân hóa quảng cáo.</p>
+  <ul>
+    <li>Ở những khu vực pháp luật yêu cầu (ví dụ Liên minh châu Âu, Anh), ứng dụng hỏi ý kiến bạn trước khi tải quảng cáo. Bạn đổi lựa chọn được trong <strong>Cài đặt → Quyền riêng tư quảng cáo</strong>.</li>
+    <li>Bạn có thể đặt lại hoặc xóa mã quảng cáo và tắt quảng cáo cá nhân hóa trong <strong>Cài đặt Android → Google → Quảng cáo</strong> (tên mục có thể khác tùy máy).</li>
+    <li>Chúng tôi giới hạn quảng cáo ở mức nội dung phù hợp và chặn các nhóm nhạy cảm như cờ bạc, hẹn hò, rượu bia.</li>
+    <li>Màn hình đọc văn khấn, Tịnh tâm và trang Premium không có quảng cáo. Người dùng Premium không thấy quảng cáo và ứng dụng không gửi yêu cầu quảng cáo.</li>
+  </ul>
+
+  <h2 id="quyen">5. Quyền truy cập trên điện thoại</h2>
+  <ul>
+    <li><strong>Thông báo</strong>: để gửi nhắc mùng 1, rằm, ngày giỗ, nhắc đi mua đồ cúng. Bạn tắt được bất cứ lúc nào.</li>
+    <li><strong>Báo thức chính xác</strong>: để nhắc đúng giờ bạn chọn.</li>
+    <li><strong>Chạy khi khởi động máy</strong>: để đặt lại các nhắc nhở sau khi điện thoại khởi động lại.</li>
+    <li><strong>Internet</strong>: để tải quảng cáo, kiểm tra gói Premium, gửi thống kê và báo lỗi, đồng bộ khi bạn đăng nhập.</li>
+  </ul>
+  <p>Ứng dụng không truy cập danh bạ, vị trí, micro, máy ảnh hay ảnh của bạn.</p>
+
+  <h2 id="luu-tru">6. Nơi lưu trữ và thời gian lưu</h2>
+  <ul>
+    <li><strong>Dữ liệu trên máy</strong>: lưu tới khi bạn xóa trong ứng dụng, xóa dữ liệu ứng dụng trong cài đặt Android hoặc gỡ ứng dụng.</li>
+    <li><strong>Dữ liệu sao lưu khi đăng nhập</strong>: lưu trên máy chủ của Google Cloud tại Singapore (vùng <code>asia-southeast1</code>), tới khi bạn xóa tài khoản. Khi bạn xóa tài khoản, dữ liệu được xóa trong vòng 30 ngày.</li>
+    <li><strong>Thông tin giao dịch Premium</strong>: lưu trong thời gian gói còn hiệu lực và thêm thời gian cần thiết để giải quyết khiếu nại, hoàn tiền và nghĩa vụ kế toán theo pháp luật.</li>
+    <li><strong>Thống kê sử dụng</strong>: tối đa 14 tháng. <strong>Báo lỗi</strong>: tối đa 90 ngày.</li>
+  </ul>
+  <p>Vì máy chủ của Google đặt ngoài Việt Nam, khi bạn dùng các tính năng có kết nối mạng, một phần dữ liệu ở trên được chuyển ra nước ngoài để xử lý. Chúng tôi thực hiện việc này theo quy định của pháp luật Việt Nam về bảo vệ dữ liệu cá nhân.</p>
+
+  <h2 id="bao-mat">7. Bảo mật</h2>
+  <p>Dữ liệu truyền qua mạng được mã hóa (HTTPS/TLS). Dữ liệu sao lưu trên Firestore chỉ tài khoản của bạn đọc và ghi được. Giao dịch được xác minh với Google ở phía máy chủ. Không có biện pháp nào an toàn tuyệt đối; nếu xảy ra sự cố lộ lọt dữ liệu, chúng tôi sẽ thông báo cho bạn và cơ quan có thẩm quyền theo quy định.</p>
+
+  <h2 id="quyen-cua-ban">8. Quyền của bạn</h2>
+  <p>Theo pháp luật Việt Nam về bảo vệ dữ liệu cá nhân (trong đó có Nghị định 13/2023/NĐ-CP), bạn có quyền được biết, đồng ý hoặc rút lại đồng ý, truy cập, chỉnh sửa, xóa, hạn chế xử lý, phản đối xử lý, khiếu nại và yêu cầu bồi thường đối với dữ liệu cá nhân của mình. Cách thực hiện:</p>
+  <ul>
+    <li><strong>Xem và sửa hồ sơ</strong>: trong ứng dụng, mục Hồ sơ của tôi.</li>
+    <li><strong>Xóa dữ liệu trên máy</strong>: Cài đặt → Dữ liệu của tôi → Xóa dữ liệu trên máy.</li>
+    <li><strong>Xóa tài khoản và dữ liệu sao lưu</strong>: xem <a href="delete-data.html">hướng dẫn xóa tài khoản và dữ liệu</a>, làm được cả khi đã gỡ ứng dụng.</li>
+    <li><strong>Rút lại đồng ý quảng cáo</strong>: Cài đặt → Quyền riêng tư quảng cáo (nếu có ở khu vực của bạn), hoặc trong cài đặt quảng cáo của Android.</li>
+    <li><strong>Yêu cầu khác</strong>: gửi email tới <a href="mailto:hieudtse02895@gmail.com">hieudtse02895@gmail.com</a>. Chúng tôi trả lời trong thời hạn pháp luật quy định và có thể cần xác minh bạn là chủ dữ liệu.</li>
+  </ul>
+
+  <h2 id="tre-em">9. Trẻ em</h2>
+  <p>Ứng dụng dành cho người lớn và không hướng tới trẻ em. Chúng tôi không cố ý thu thập dữ liệu của trẻ dưới 16 tuổi. Nếu bạn là cha mẹ hoặc người giám hộ và cho rằng trẻ đã cung cấp dữ liệu, hãy liên hệ để chúng tôi xóa.</p>
+
+  <h2 id="thay-doi">10. Thay đổi chính sách</h2>
+  <p>Khi chính sách thay đổi, chúng tôi cập nhật ngày hiệu lực ở đầu trang. Với thay đổi quan trọng (ví dụ thu thập loại dữ liệu mới), chúng tôi thông báo trong ứng dụng trước khi áp dụng.</p>
+
+  <h2 id="lien-he">11. Liên hệ</h2>
+  <p>Nhà phát triển: <strong>Hieugie</strong><br>
+  Email: <a href="mailto:hieudtse02895@gmail.com">hieudtse02895@gmail.com</a><br>
+  Website: <a href="../">trang chủ Âm Lịch</a></p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Hieugie</span>
+    <a href="privacy.html">Chính sách quyền riêng tư</a>
+    <a href="terms.html">Điều khoản sử dụng</a>
+    <a href="delete-data.html">Xóa tài khoản và dữ liệu</a>
+  </div>
+</footer>
+</body>
+</html>
